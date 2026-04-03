@@ -1,0 +1,1 @@
+This page is to introduce development tips for partner and customer developers
