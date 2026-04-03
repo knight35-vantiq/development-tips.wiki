@@ -15,7 +15,7 @@ Multi-modal Language Model (MLM)은 전통적인 텍스트 전용 모델의 한�
 Multi-modal 모델을 사용하기 위해서는 입력 데이터(Prompt) 구성 시 텍스트와 미디어 파일(URI)을 적절한 구조로 결합해야 합니다.
 
 ### 2.1 GenAI Flow 설정
-입력 데이터는 보통 분석용 **Prompt**와 미디어 파일의 **Public URI**(또는 Base64 인코딩 데이터)로 구성됩니다. LangChain과 같은 프레임워크를 사용하면 이를 표준화된 메시지 객체로 변환할 수 있습니다.
+입력 데이터는 보통 분석용 Prompt와 미디어 파일의 Public URI(또는 Base64 인코딩 데이터)로 구성됩니다. LangChain과 같은 프레임워크를 사용하면 이를 표준화된 메시지 객체로 변환할 수 있습니다.
 
 ### 2.2 코드 구현 (Python)
 아래는 `langchain_core`를 활용하여 사용자 입력값으로부터 Multi-modal 메시지를 구성하는 GenAI Flow의 Codeblock에 추가하는 예시 코드입니다.
@@ -42,7 +42,7 @@ from langchain_core.messages import HumanMessage
     return [msg]
 ```
 
-## 3. LLM 호출
+### 2.3. LLM 호출
 
 구성된 메시지는 Multi-modal을 지원하는 최신 모델에 전달되어 처리됩니다. 
 
@@ -53,7 +53,7 @@ from langchain_core.messages import HumanMessage
     2.  Processing: 모델이 이미지/비디오 특징점(Feature)과 텍스트 토큰을 결합하여 분석.
     3.  Output: 시각적 정보를 바탕으로 한 텍스트 답변 생성.
 
-## 4. 동영상 처리 (예: Google Gemini)
+## 3. 동영상 처리 (예: Google Gemini)
 
 현재 2026년 기준으로 Gemini 3.1 (등 최신 계열) 모델은 비디오 형식을 네이티브하게 지원합니다.
 
