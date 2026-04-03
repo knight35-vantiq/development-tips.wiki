@@ -17,6 +17,8 @@ Multi-modal 모델을 사용하기 위해서는 입력 데이터(Prompt) 구성 
 ### 2.1 GenAI Flow 설정
 입력 데이터는 보통 분석용 Prompt와 미디어 파일의 Public URI(또는 Base64 인코딩 데이터)로 구성됩니다. LangChain과 같은 프레임워크를 사용하면 이를 표준화된 메시지 객체로 변환할 수 있습니다.
 
+<img width="534" height="647" alt="스크린샷 2026-04-03 오후 2 50 24" src="https://github.com/user-attachments/assets/fa05e82f-5df9-4c1c-819d-08d613906548" />
+
 ### 2.2 코드 구현 (Python)
 아래는 `langchain_core`를 활용하여 사용자 입력값으로부터 Multi-modal 메시지를 구성하는 GenAI Flow의 Codeblock에 추가하는 예시 코드입니다.
 
@@ -90,3 +92,4 @@ msg = HumanMessage(
 * 최대 길이: 약 45분~1시간 내외의 영상을 한 번에 컨텍스트로 수용할 수 있습니다.
 * 분석 방식: 영상 내의 시각적 흐름뿐만 아니라 오디오 트랙까지 동시에 분석하여 답변을 생성합니다.
 * 토큰 소모: 비디오는 프레임당 일정량의 토큰을 소모하므로, 긴 영상의 경우 `Gemini 3.1 Pro`와 같이 거대 컨텍스트 창(1M~2M 토큰)을 가진 모델을 선택하는 것이 유리합니다.
+
