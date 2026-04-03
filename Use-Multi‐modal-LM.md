@@ -40,7 +40,7 @@ from langchain_core.messages import HumanMessage
     )
     
     return [msg]
-
+```
 
 ## 3. LLM 호출
 
