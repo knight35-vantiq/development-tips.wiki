@@ -15,7 +15,7 @@ Multi-modal Language Model (MLM)은 전통적인 텍스트 전용 모델의 한�
 Multi-modal 모델을 사용하기 위해서는 입력 데이터(Prompt) 구성 시 텍스트와 미디어 파일(URI)을 적절한 구조로 결합해야 합니다.
 
 ### 2.1 GenAI Flow 설정
-입력 데이터는 보통 분석용 Prompt와 미디어 파일의 Public URI(또는 Base64 인코딩 데이터)로 구성됩니다. LangChain과 같은 프레임워크를 사용하면 이를 표준화된 메시지 객체로 변환할 수 있습니다.
+입력 데이터는 보통 분석용 Prompt와 미디어 파일의 Public URI(또는 Base64 인코딩 데이터)로 구성됩니다. LangChain과 같은 프레임워크를 사용하면 이를 표준화된 메시지 객체로 변환할 수 있습니다. CodeBlock에 다음에 소개하는 코드를 삽입하고, LLM에는 적절한 multi-modal LM을 설정하면 됩니다.
 
 <img width="534" height="647" alt="스크린샷 2026-04-03 오후 2 50 24" src="https://github.com/user-attachments/assets/fa05e82f-5df9-4c1c-819d-08d613906548" />
 
