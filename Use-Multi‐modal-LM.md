@@ -48,8 +48,8 @@ from langchain_core.messages import HumanMessage
 
 구성된 메시지는 Multi-modal을 지원하는 최신 모델에 전달되어 처리됩니다. 
 
-* 추천 모델: Gemini 3.5 (Google)
-    * Gemini 3.5는 고해상도 이미지 분석뿐만 아니라 긴 분량의 동영상 시퀀스를 정밀하게 이해하는 데 최적화되어 있습니다.
+* 추천 모델: Gemini 3.1 (Google)
+    * Gemini 3.1는 고해상도 이미지 분석뿐만 아니라 긴 분량의 동영상 시퀀스를 정밀하게 이해하는 데 최적화되어 있습니다.
 * 작동 원리:
     1.  Input: 위에서 생성된 `HumanMessage` 객체를 모델에 전달.
     2.  Processing: 모델이 이미지/비디오 특징점(Feature)과 텍스트 토큰을 결합하여 분석.
