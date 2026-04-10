@@ -73,6 +73,8 @@ ffmpeg -f avfoundation -framerate 30 -video_size 640x480 -i "0"
 
 ---
 
+참조: [MMFPEG과 MediaRTX를 함께 사용하는 이유](https://github.com/knight35-vantiq/development-tips/wiki/%EB%B9%84%EB%94%94%EC%98%A4-%EC%86%8C%EC%8A%A4:-FFmpeg---MediaMTX%EB%A5%BC-%ED%95%A8%EA%BB%98-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
+
 ## 4. Vantiq 연결 방식
 
 ### 4.1 Edge 환경
